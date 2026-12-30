@@ -104,6 +104,7 @@ def main():
                 "role": "assistant",
                 "content": response.content
             }
+            history.append(user_message)
             history.append(response_msg)
 
             print_response(response)
